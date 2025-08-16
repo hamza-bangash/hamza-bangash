@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Hamza Bangash</h1>
 <h3 align="center">🚀 A passionate Machine Learning and Data Science enthusiast from Pakistan</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hamza-bangash&label=Profile%20views&color=0e75b6&style=flat" alt="hamza-bangash" />
-</p>
+
 
 ---
 
