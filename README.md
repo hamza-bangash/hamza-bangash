@@ -28,7 +28,7 @@
   </a>
 </p>
 
-📧 Email: **p229222@pwr.nu.edu.pk**
+📧 Email: **hamzalalsahibkhan@gmail.com**
 
 ---
 
